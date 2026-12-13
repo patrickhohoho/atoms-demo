@@ -1,0 +1,179 @@
+{
+  "status": "success",
+  "results": [
+    {
+      "status": "success",
+      "filename": "homepage-candidate-1.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2dhuicanea/homepage-candidate-1.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2dhuicanea/homepage-candidate-1.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2dhuicanea/homepage-candidate-1.png",
+      "requested_size": "1536x1024",
+      "size": "1536x1024",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "homepage-candidate-2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2dibicandq/homepage-candidate-2.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2dibicandq/homepage-candidate-2.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2dibicandq/homepage-candidate-2.png",
+      "requested_size": "1536x1024",
+      "size": "1536x1024",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "homepage-candidate-3.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2dioicanga/homepage-candidate-3.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2dioicanga/homepage-candidate-3.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2dioicanga/homepage-candidate-3.png",
+      "requested_size": "1536x1024",
+      "size": "1536x1024",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "homepage-candidate-4.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2di3acanfq/homepage-candidate-4.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2di3acanfq/homepage-candidate-4.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2di3acanfq/homepage-candidate-4.png",
+      "requested_size": "1536x1024",
+      "size": "1536x1024",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "homepage-candidate-5.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2djiacanfa/homepage-candidate-5.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2djiacanfa/homepage-candidate-5.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2djiacanfa/homepage-candidate-5.png",
+      "requested_size": "1536x1024",
+      "size": "1536x1024",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "logo-mark.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2djvacaneq/logo-mark.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2djvacaneq/logo-mark.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2djvacaneq/logo-mark.png",
+      "requested_size": "1024x1024",
+      "size": "1024x1024",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "agent-pm-emma.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tpkycanfq/agent-pm-emma.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tpkycanfq/agent-pm-emma.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tpkycanfq/agent-pm-emma.png",
+      "requested_size": "1536x1152",
+      "size": "1536x1152",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "agent-engineer-alex.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tpxycanfa/agent-engineer-alex.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tpxycanfa/agent-engineer-alex.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tpxycanfa/agent-engineer-alex.png",
+      "requested_size": "1536x1152",
+      "size": "1536x1152",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "agent-qa-iris.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tqeycaneq/agent-qa-iris.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tqeycaneq/agent-qa-iris.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tqeycaneq/agent-qa-iris.png",
+      "requested_size": "1536x1152",
+      "size": "1536x1152",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "showcase-pomodoro.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tqrycanea/showcase-pomodoro.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tqrycanea/showcase-pomodoro.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tqrycanea/showcase-pomodoro.png",
+      "requested_size": "1536x960",
+      "size": "1536x960",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "showcase-kanban.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tq6qcandq/showcase-kanban.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tq6qcandq/showcase-kanban.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tq6qcandq/showcase-kanban.png",
+      "requested_size": "1536x960",
+      "size": "1536x960",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "showcase-weather.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2trlqcanga/showcase-weather.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2trlqcanga/showcase-weather.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2trlqcanga/showcase-weather.png",
+      "requested_size": "1536x960",
+      "size": "1536x960",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "showcase-expense.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tryicanfq/showcase-expense.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tryicanfq/showcase-expense.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tryicanfq/showcase-expense.png",
+      "requested_size": "1536x960",
+      "size": "1536x960",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "showcase-recipes.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tsficanfa/showcase-recipes.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tsficanfa/showcase-recipes.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tsficanfa/showcase-recipes.png",
+      "requested_size": "1536x960",
+      "size": "1536x960",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "showcase-snake.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tssicaneq/showcase-snake.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tssicaneq/showcase-snake.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2tssicaneq/showcase-snake.png",
+      "requested_size": "1536x960",
+      "size": "1536x960",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "showcase-habits.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2ts7acanea/showcase-habits.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2ts7acanea/showcase-habits.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2ts7acanea/showcase-habits.png",
+      "requested_size": "1536x960",
+      "size": "1536x960",
+      "size_adjustments": []
+    },
+    {
+      "status": "success",
+      "filename": "showcase-notes.jpg",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2ttmacandq/showcase-notes.png",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2ttmacandq/showcase-notes.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1688882/2026-12-12/4g2ttmacandq/showcase-notes.png",
+      "requested_size": "1536x960",
+      "size": "1536x960",
+      "size_adjustments": []
+    }
+  ],
+  "success_count": 17,
+  "failed_count": 0,
+  "running_count": 0,
+  "message": "Generated 17/17 images total"
+}

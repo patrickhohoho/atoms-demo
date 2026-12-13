@@ -1,0 +1,52 @@
+{
+  "title": "versions",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "project_id": {
+      "type": "integer"
+    },
+    "version_no": {
+      "type": "integer"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "html": {
+      "type": "string",
+      "format": "text"
+    },
+    "prd": {
+      "type": "string",
+      "format": "text"
+    },
+    "qa_report": {
+      "type": "string",
+      "format": "text"
+    },
+    "qa_score": {
+      "type": "integer"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "project_id",
+    "version_no",
+    "summary",
+    "html",
+    "prd"
+  ],
+  "create_only": false
+}
